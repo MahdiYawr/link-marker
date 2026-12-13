@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; base-uri 'none'; form-action 'none'">
+<title>لینک‌مارکر | ابزار ساخت لینک UTM</title>
+<link rel="stylesheet" href="./styles.css">
+<script src="./utm.js" defer></script>
+<script src="./app.js" defer></script>
+</head>
+<body>
+<main>
+<header>
+  <div class="wordmark"><span aria-hidden="true">↗</span><b lang="en" dir="ltr">LINK MARKER</b></div>
+  <p class="kicker">ابزار ساخت لینک UTM</p>
+  <h1>برای هر کانال،<br>یک <em>لینک مشخص.</em></h1>
+  <p>به لینک‌هات برچسب کمپین اضافه کن تا در ابزار تحلیل خودت بفهمی ترافیک از کجا اومده.</p>
+</header>
+<div class="grid">
+ <section class="panel" aria-labelledby="form-title">
+  <div class="panel-head"><h2 id="form-title">مشخصات لینک</h2><button class="secondary" type="button" id="example">پر کردن با مثال</button></div>
+  <form id="builder" autocomplete="off" novalidate>
+   <label for="destination">آدرس مقصد <small>ضروری</small></label>
+   <input id="destination" type="text" dir="ltr" inputmode="url" autocapitalize="none" spellcheck="false" placeholder="https://example.com/coffee" maxlength="4000" required>
+   <div class="fields">
+    <div><label for="source">منبع <small>ضروری</small></label><input id="source" dir="auto" maxlength="150" placeholder="telegram" required></div>
+    <div><label for="medium">نوع کانال</label><input id="medium" dir="auto" maxlength="150" placeholder="social"></div>
+    <div><label for="campaign">نام کمپین</label><input id="campaign" dir="auto" maxlength="150" placeholder="spring_launch"></div>
+    <div><label for="content">نسخهٔ محتوا</label><input id="content" dir="auto" maxlength="150" placeholder="post_a"></div>
+    <div><label for="term">کلیدواژه</label><input id="term" dir="auto" maxlength="150" placeholder="coffee"></div>
+   </div>
+   <p id="error" class="error" role="alert" hidden></p>
+   <div class="actions"><button class="primary" type="submit" id="build" disabled>ساخت لینک <span aria-hidden="true">↗</span></button><button class="secondary" type="reset">پاک کردن</button></div>
+  </form>
+  <noscript>برای ساخت لینک، جاوااسکریپت این صفحه رو فعال کن.</noscript>
+ </section>
+ <section class="panel result" aria-labelledby="result-title">
+  <div class="eyebrow">۰۲ / خروجی</div>
+  <h2 id="result-title">لینک آمادهٔ کپی</h2>
+  <label class="sr-only" for="output">لینک تولیدشده</label>
+  <textarea dir="ltr" id="output" readonly rows="5" placeholder="پس از ساخت، لینک اینجا نمایش داده میشه."></textarea>
+  <button type="button" class="secondary" id="copy" disabled>کپی لینک</button>
+  <p id="status" class="status" role="status"></p>
+  <div class="note"><strong>پردازش فقط در مرورگر</strong><p>ابزار لینک‌ها رو ارسال یا ذخیره نمیکنه. داخل آدرس یا نام کمپین، اطلاعات محرمانه نذار.</p></div>
+ </section>
+</div>
+<footer><span>ساخته شده با HTML، CSS و JavaScript</span><span>بدون حساب کاربری، API یا ردیاب</span></footer>
+</main>
+</body>
+</html>
